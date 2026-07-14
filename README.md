@@ -18,7 +18,7 @@ Every skill drafts and coaches. You always review and send. Nothing here message
 Works in the Claude Code CLI, the desktop app, and the VS Code extension.
 
 ```
-/plugin marketplace add GigRadar/claude-skills
+/plugin marketplace add GigRadar/upwork-claude-skills
 /plugin install upwork-kit@gigradar
 ```
 

@@ -12,7 +12,7 @@ Every skill drafts and coaches. You review and send. Nothing messages a client o
 ## Install
 
 ```
-/plugin marketplace add GigRadar/claude-skills
+/plugin marketplace add GigRadar/upwork-claude-skills
 /plugin install upwork-kit@gigradar
 ```
 
