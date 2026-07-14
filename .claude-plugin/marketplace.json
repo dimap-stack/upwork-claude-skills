@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "gigradar",
+  "owner": {
+    "name": "GigRadar",
+    "url": "https://gigradar.io"
+  },
+  "metadata": {
+    "description": "Free Claude tools from GigRadar for winning work on Upwork.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "upwork-kit",
+      "source": "./plugins/upwork-kit",
+      "description": "Win more work on Upwork. Draft proposals in your voice, grade your cover letters before you send, write chat replies that book calls, and keep your account safe from bans. Built by GigRadar from data across 3,000+ agencies and 6M+ proposals.",
+      "version": "1.0.0",
+      "author": {
+        "name": "GigRadar",
+        "url": "https://gigradar.io"
+      },
+      "homepage": "https://gigradar.io",
+      "category": "productivity",
+      "keywords": ["upwork", "freelance", "proposals", "cover-letter", "outreach", "sales", "follow-up"]
+    }
+  ]
+}

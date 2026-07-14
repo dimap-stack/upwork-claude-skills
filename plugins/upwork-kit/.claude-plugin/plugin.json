@@ -1,0 +1,12 @@
+{
+  "name": "upwork-kit",
+  "description": "Win more work on Upwork. Draft proposals in your voice, grade your cover letters before you send, write chat replies that book calls, and keep your account safe from bans. Four GigRadar skills built from data across 3,000+ agencies and 6M+ proposals.",
+  "version": "1.0.0",
+  "author": {
+    "name": "GigRadar",
+    "url": "https://gigradar.io"
+  },
+  "homepage": "https://gigradar.io",
+  "license": "MIT",
+  "keywords": ["upwork", "freelance", "proposals", "cover-letter", "chat", "follow-up", "ban", "sales", "outreach"]
+}
